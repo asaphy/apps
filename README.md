@@ -17,10 +17,11 @@ Each privacy policy says only what the app's own code shows. If an app starts se
 | Day Trips | https://asaphy.github.io/apps/day-trips/privacy/ | https://asaphy.github.io/apps/day-trips/support/ |
 | Routine Deck | https://asaphy.github.io/apps/routine-deck/privacy/ | https://asaphy.github.io/apps/routine-deck/support/ |
 | Ninefold | https://asaphy.github.io/apps/ninefold/privacy/ | https://asaphy.github.io/apps/ninefold/support/ |
+| Bookhound | https://asaphy.github.io/apps/bookhound/privacy/ | https://asaphy.github.io/apps/bookhound/support/ |
 
 ## Before publishing
 
-1. The support email is `asaph.yuan@gmail.com`. To change it, replace it in `tools/content.py` and in every page.
+1. The support email is `asaph.yuan@gmail.com`. To change it, edit `EMAIL` in `tools/content.py` and build again (below).
 2. Make the repository public, then Settings > Pages > Deploy from a branch > `main` / root.
 
 ## Changing a page
@@ -30,5 +31,3 @@ Edit `tools/content.py` (the words) or `tools/style.css`, then from the reposito
 ```
 python3 tools/build.py . && cp tools/style.css style.css
 ```
-
-and run the email script again if the address isn't in `tools/content.py`.
