@@ -59,7 +59,7 @@ for a in APPS:
     secs = "\n".join(f"<h2>{e(h)}</h2>\n<p>{e(t)}</p>" for h, t in a["privacy"])
     write(f"{s}/privacy/index.html", page(f"Privacy policy · {a['name']}", f"""{nav}
 <h1>{n} privacy policy</h1>
-<p class="date">Last updated {UPDATED}</p>
+<p class="date">Last updated {a.get("updated", UPDATED)}</p>
 {secs}
 <h2>Changes and contact</h2>
 <p>If this policy changes, the new version will be posted here with a new date. Questions: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>""", 2, f"How {a['name']} handles your data."))

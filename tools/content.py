@@ -1,6 +1,6 @@
 # Content for each app. Every privacy line here is taken from what the app's own code and docs show.
 UPDATED = "December 24, 2026"
-EMAIL = "SUPPORT-EMAIL-TBD"
+EMAIL = "asaph.yuan@gmail.com"
 
 APPS = [
  dict(slug="bellwork", name="Bellwork", store="Bellwork: Home Workouts",
@@ -98,22 +98,25 @@ APPS = [
    ("Does it work outside Richmond?", "Not yet. The places are all within reach of Glen Allen and Richmond, Virginia."),
    ("How do I move my trips to a new iPhone?", "Restore the new iPhone from an iCloud or computer backup of the old one."),
   ]),
- dict(slug="routine-deck", name="Routine Deck", store="Routine Deck",
+ dict(slug="routine-deck", name="Routine Deck", store="Routine Deck: Daily Cards",
   tagline="A routine is a deck of cards.",
-  blurb="Play one card at a time while its color runs down with its time. For mornings, evenings or any routine, with a widget, a Live Activity and reminders.",
+  blurb="Say when, what you want more of and how long you've got, and Routine Deck deals a routine that fits. Then play one card at a time while its color runs down with its time.",
   privacy=[
-   ("The short version", "Routine Deck doesn't collect any information about you. There's no account, no ads, no analytics and no tracking, and the app sends nothing to us."),
-   ("What stays on your iPhone", "Your decks, cards, history and settings are saved on your iPhone. If you back up your iPhone, they're part of that backup. Deleting the app deletes them."),
+   ("The short version", "Routine Deck doesn't collect any information about you. There's no account, no ads, no analytics and no tracking, and the app never sends anything to us."),
+   ("What stays on your iPhone", "Your decks, cards, history and settings are saved on your iPhone. If you back up your iPhone, they're part of that backup."),
+   ("What leaves your iPhone", "Only what you share yourself: a deck you send to someone, or a backup you save. Either one is a file made on your iPhone that goes only where you send it from the share sheet. Restoring a backup reads only the file you pick."),
    ("Reminders, widgets and the Lock Screen", "Reminders are scheduled on your iPhone. The Home Screen widget, the Live Activity and the Control Center button read your routine from a folder the app shares with them on your iPhone."),
-   ("Sharing a deck", "If you share a deck, it goes as a file only where you send it from the share sheet."),
    ("Links", "Routines in the Ideas tab link to the published sources they come from. Those websites have their own privacy policies."),
+   ("Apple", "If you've chosen to share analytics with app developers in your iPhone's settings, Apple may give us crash reports and usage figures that don't identify you."),
    ("Children", "Routine Deck collects no information from anyone, including children."),
+   ("Deleting your data", "Erase history in Settings removes your streaks and times. Deleting the app removes everything it saved on your iPhone."),
   ],
   faq=[
    ("I'm not getting reminders.", "Check that notifications are allowed for Routine Deck in the iPhone's Settings, Notifications."),
    ("Is the timer still right after I lock my phone?", "Yes. The time comes from the clock, not from counting while the app is open, so it stays right while your iPhone is locked."),
-   ("How do I change the look?", "Choose a skin in Settings. The widget and the Lock Screen follow it."),
-   ("How do I move my decks to a new iPhone?", "Restore the new iPhone from an iCloud or computer backup of the old one."),
+   ("How do I change the look?", "Choose a skin in Routine Deck's Settings. The widget and the Lock Screen follow it."),
+   ("How do I move my decks to a new iPhone?", "In Settings, tap Save a backup and send the file to your new iPhone. There, tap Restore a backup on the first screen or in Settings, and pick the file."),
+   ("A backup won't open.", "Make sure you picked the file Routine Deck saved, and that it arrived whole. Save a new backup on the old iPhone and try again."),
   ]),
  dict(slug="ninefold", name="Ninefold", store="Ninefold",
   tagline="Big goals grow from little steps.",
@@ -130,5 +133,27 @@ APPS = [
    ("I missed a day.", "Open Days and fill in the steps you took. Step totals never go down."),
    ("Can I have more than one chart?", "Yes. Tap New chart in the charts menu."),
    ("How do I move my charts to a new iPhone?", "Restore the new iPhone from an iCloud or computer backup of the old one."),
+  ]),
+ dict(slug="bookhound", name="Bookhound", store="Bookhound", updated="December 31, 2026",
+  tagline="Log every read, and every reread.",
+  blurb="A hand-drawn book tracker for grown-ups and their kids: scan a book, log each time you read it, and count to a big goal together.",
+  privacy=[
+   ("The short version", "Bookhound doesn't collect any data. Your books stay on your iPhone and in your own iCloud. There's no account, no ads, no analytics and no tracking, and the app sends nothing to us."),
+   ("What you put in the app", "Books, reads, dates, ratings, blurbs, quotes, notes, covers, goals and the names you give readers, including your children's, are saved on your iPhone. If you back up your iPhone, they're part of that backup."),
+   ("iCloud", "If you're signed in to iCloud, Bookhound also keeps a copy in your own private iCloud, so your books come back on a new iPhone. We can't read it, and it counts toward your iCloud storage. You can turn this off in Bookhound's settings."),
+   ("Family sharing", "If you invite someone, they can see and change everything on your shelf, including your own reads and notes and the names of all your readers. The shared shelf is kept in the inviting person's iCloud. Either of you can end it at any time; the person who joined keeps a copy of the shelf on their iPhone. Apple shows each of you the other's name."),
+   ("Looking up books", "To fill in a book, the app sends its ISBN, title or author to Open Library, a project of the Internet Archive, and downloads the cover from there. It sends nothing about you. Like any website, Open Library can see your internet address, and it has its own privacy policy."),
+   ("Camera and photos", "The camera is used only to scan barcodes and photograph covers. Reading the barcode or the words on a cover happens on your iPhone. A photo is kept only if you use it as a book's cover."),
+   ("Sharing and exports", "Cards, backups and exports are made on your iPhone and go only where you send them."),
+   ("Children", "Bookhound is for parents and adult readers. We collect no information from anyone, including children."),
+   ("Deleting your data", "Remove a book or a reader in the app to delete it. Deleting the app removes everything from the iPhone. To delete the iCloud copy, open the iPhone's Settings, tap your name, iCloud, then the list of apps using storage, and choose Bookhound."),
+  ],
+  faq=[
+   ("How do I move my books to a new iPhone?", "Sign in to the new iPhone with the same Apple Account, install Bookhound and open it. Your books come back from iCloud. You can also use Export my library, Backup, and bring the file in with Import or restore."),
+   ("Can both parents log the kids' books?", "Yes. In Bookhound's settings, open Family sharing and invite the other parent. They need their own iPhone, Apple Account and Bookhound."),
+   ("The scanner doesn't find my book.", "Try the barcode on the back cover that starts with 978 or 979. If the book isn't in Open Library, you can fill it in yourself."),
+   ("The page count is wrong.", "Open Library lists many editions. Open the book, tap Edit book and change it."),
+   ("Settings says iCloud isn't taking changes.", "Your books are safe on the iPhone. Check that you're online and have iCloud storage left, then open Bookhound again."),
+   ("Can I bring my books from Goodreads or StoryGraph?", "Yes. Export a CSV file from there, then use Import or restore in Bookhound's settings."),
   ]),
 ]
