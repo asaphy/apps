@@ -20,7 +20,7 @@ Each privacy policy says only what the app's own code shows. If an app starts se
 
 ## Before publishing
 
-1. Set the support email: `sh tools/set-support-email.sh you@yourdomain`. Every page shows `SUPPORT-EMAIL-TBD` until then.
+1. The support email is `asaph.yuan@gmail.com`. To change it, replace it in `tools/content.py` and in every page.
 2. Make the repository public, then Settings > Pages > Deploy from a branch > `main` / root.
 
 ## Changing a page

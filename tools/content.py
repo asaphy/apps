@@ -1,6 +1,6 @@
 # Content for each app. Every privacy line here is taken from what the app's own code and docs show.
 UPDATED = "December 24, 2026"
-EMAIL = "SUPPORT-EMAIL-TBD"
+EMAIL = "asaph.yuan@gmail.com"
 
 APPS = [
  dict(slug="bellwork", name="Bellwork", store="Bellwork: Home Workouts",
